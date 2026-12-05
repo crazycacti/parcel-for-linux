@@ -33,13 +33,42 @@ sudo pacman -S --needed pacman-contrib
 
 The package is built against current Arch libraries. If a later system update stops Parcel from starting, install the newest release.
 
-### Other distributions
+### Debian 13 and Ubuntu 26.04
 
-Parcel also runs on Debian, Ubuntu, Fedora and openSUSE, but there are no packages for them yet.
+```bash
+curl -LO https://github.com/crazycacti/parcel-for-linux/releases/latest/download/parcel-updater-debian13-amd64.deb
+sudo apt install ./parcel-updater-debian13-amd64.deb
+```
+
+The same package works on Ubuntu 26.04.
+
+### Fedora 45
+
+```bash
+sudo dnf install https://github.com/crazycacti/parcel-for-linux/releases/latest/download/parcel-updater-fedora45-x86_64.rpm
+```
+
+### openSUSE Tumbleweed
+
+```bash
+curl -LO https://github.com/crazycacti/parcel-for-linux/releases/latest/download/parcel-updater-opensuse-tumbleweed-x86_64.rpm
+sudo zypper install --allow-unsigned-rpm ./parcel-updater-opensuse-tumbleweed-x86_64.rpm
+```
+
+### What each system gets
+
+| System | System updates | Flatpak and firmware | AUR, news, holds, maintenance |
+| --- | --- | --- | --- |
+| Arch and derivatives | Yes | Yes | Yes |
+| Debian and Ubuntu | Yes | Yes | No |
+| Fedora | Yes | Yes | No |
+| openSUSE | Yes | Yes | No |
+
+Arch on KDE Plasma gets daily use. The other systems are built and tested in containers.
 
 ## What it does
 
-- Checks the official repositories, the AUR, Flatpak, firmware and Plasma add-ons.
+- Checks your system packages, Flatpak, firmware and Plasma add-ons, plus the AUR on Arch.
 - Shows one progress bar across every package and step, with a package count and time left.
 - Asks for your password or an answer in its own window when a tool needs one.
 - Warns about unread Arch news, low disk space, a full `/boot` and a low battery before an upgrade.
@@ -71,9 +100,9 @@ parcel --version
 
 ## Requirements
 
-- Arch Linux or a derivative on x86_64
+- x86_64, on Arch, Debian 13, Ubuntu 26.04, Fedora 45 or openSUSE Tumbleweed
 - KDE Plasma 6 for the tray dropdown; on other desktops the tray icon opens the window
-- An AUR helper (paru, yay or pikaur) for AUR updates
+- On Arch, an AUR helper (paru, yay or pikaur) for AUR updates
 
 ## Privacy
 
