@@ -75,6 +75,7 @@ Arch on KDE Plasma gets daily use. The other systems are built and tested in con
 - Explains common failures, such as an old keyring, conflicting files or a bad AUR checksum.
 - Offers to upgrade only official packages when the AUR helper is broken or the AUR is down.
 - Suggests a restart when one is needed, and lists `.pacnew` files, orphaned packages and cache size.
+- Updates itself from this repository's releases. Turn that off in Settings.
 - Holds a package back when you need to, and always upgrades the whole system, because [Arch doesn't support partial upgrades](https://wiki.archlinux.org/title/System_maintenance#Partial_upgrades_are_unsupported).
 
 <p align="center">
@@ -112,7 +113,7 @@ parcel --version
 
 ## Privacy
 
-Parcel sends no telemetry and has no account. When the matching options are on, your IP address and a client name reach archlinux.org (news), your package mirrors, aur.archlinux.org (through your AUR helper), the KDE Store (with the IDs of your installed widgets), your Flatpak remotes and the LVFS.
+Parcel sends no telemetry and has no account. When the matching options are on, your IP address and a client name reach archlinux.org (news), your package mirrors, aur.archlinux.org (through your AUR helper), the KDE Store (with the IDs of your installed widgets), your Flatpak remotes, the LVFS and GitHub (for Parcel's own updates).
 
 ## Feedback
 
