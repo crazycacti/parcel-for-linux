@@ -70,15 +70,21 @@ Arch on KDE Plasma gets daily use. The other systems are built and tested in con
 
 - Checks your system packages, Flatpak, firmware and Plasma add-ons, plus the AUR on Arch.
 - Shows one progress bar across every package and step, with a package count and time left.
-- Asks for your password or an answer in its own window when a tool needs one.
+- Asks for your password or an answer in its own window when a tool needs one, with Yes and No buttons for simple questions.
 - Warns about unread Arch news, low disk space, a full `/boot` and a low battery before an upgrade.
 - Explains common failures, such as an old keyring, conflicting files or a bad AUR checksum.
+- Offers to upgrade only official packages when the AUR helper is broken or the AUR is down.
 - Suggests a restart when one is needed, and lists `.pacnew` files, orphaned packages and cache size.
 - Holds a package back when you need to, and always upgrades the whole system, because [Arch doesn't support partial upgrades](https://wiki.archlinux.org/title/System_maintenance#Partial_upgrades_are_unsupported).
 
 <p align="center">
   <img src="docs/dropdown.png" alt="The tray dropdown listing updates with an Upgrade button" width="268">
-  <img src="docs/upgrade.png" alt="An upgrade in progress, showing packages done and the time left" width="478">
+  <img src="docs/upgrade.png" alt="An upgrade in progress, showing the time left, the current package and the log" width="478">
+</p>
+
+<p align="center">
+  <img src="docs/details.png" alt="A selected package showing its source, download size, installed size and links" width="373">
+  <img src="docs/question.png" alt="An upgrade paused on a question with Yes and No buttons" width="373">
 </p>
 
 ## Everyday use
